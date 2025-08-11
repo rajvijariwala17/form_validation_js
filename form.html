@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <style>
+        body { font-family: sans-serif; display: grid; place-content: center;  background-color: #f0f2f5; }
+        form { background: white; border: 1px solid #ddd; padding: 3rem; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 400px; }
+        h1 { text-align: center; }
+        .input-group { margin-bottom: 1.25rem; }
+        .input-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .input-group input { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        .gender-options label { font-weight: normal; margin-left: 5px; margin-right: 15px; }
+        button { font-size: 1.2rem; padding: 10px 20px; cursor: pointer; width: 100%; background-color: #007bff; color: white; border: none; border-radius: 5px; }
+        .error { color: red; font-size: 0.9em; height: 1em; margin-top: 4px; }
+    </style>
+</head>
+<body>
+    
+    <form id="validation-form" novalidate>
+        <h1>Sign Up</h1>
+
+        <div class="input-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username">
+            <div id="username-error" class="error"></div>
+        </div>
+        
+        <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+            <div id="password-error" class="error"></div>
+        </div>
+        
+        <div class="input-group">
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" name="mobile">
+            <div id="mobile-error" class="error"></div>
+        </div>
+        
+        <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <div id="email-error" class="error"></div>
+        </div>
+        
+        <div class="input-group">
+            <label>Gender</label>
+            <div class="gender-options">
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </div>
+            <div id="gender-error" class="error"></div>
+        </div>
+
+        <div class="input-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+            <div id="dob-error" class="error"></div>
+        </div>
+
+        <button type="submit">Sign Up</button>
+    </form>
+    
+    <script src="script.js"></script>
+</body>
+</html>
